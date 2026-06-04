@@ -1,0 +1,41 @@
+.item{
+    background-image: 
+    linear-gradient(to right , #00c758e6, #05df7280), url(../../../../../src/assets/istockphoto-1203599923-612x612.jpg);
+background-position: center;
+background-size: cover;
+height: 100%;
+
+}
+swiper-container::part(button-prev){
+    background-color: white;
+    border-radius: 50%;
+    width: 17px;
+    height: 17px;
+    padding: 12px;
+    box-shadow: 0 0 10px black ;
+    color: green;
+    text-align: center;
+}
+swiper-container::part(button-next){
+    background-color: white;
+    border-radius: 50%;
+    width: 17px;
+    height: 17px;
+    padding: 12px;
+    box-shadow: 0 0 10px black ;
+    color: green;
+    text-align: center;
+}
+swiper-container::part(bullet){
+    background-color: white;
+    width: 15px;
+    height: 15px;
+    
+}
+swiper-container::part(bullet-active){
+    background-color: white;
+    width: 20px;
+    height: 15px;
+    border-radius: 10px;
+    transition: all .5s;
+}
